@@ -1,0 +1,10 @@
+@"
+.venv/
+__pycache__/
+*.pyc
+.env
+*.log
+data/raw/*.pdf
+data/processed/*.json
+*.index
+"@ | Out-File -Encoding utf8 .gitignore
