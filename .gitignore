@@ -5,6 +5,7 @@ __pycache__/
 .env
 *.log
 data/raw/*.pdf
+*.pdf
 data/processed/*.json
 *.index
 "@ | Out-File -Encoding utf8 .gitignore
